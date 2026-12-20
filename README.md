@@ -20,7 +20,7 @@
   <a href="mailto:hola@marianoportal.com"><img alt="Correo: hola@marianoportal.com" src="https://img.shields.io/badge/Correo-hola@marianoportal.com-1c2b4a?style=for-the-badge&labelColor=14120e"></a>
 </p>
 
-Soy **Mariano Portal** ([devsiderio](https://github.com/devsiderio)), desarrollador web full stack en General Roca, Argentina. Hago sitios **veloces, accesibles y estáticos** con Astro, TypeScript, SVG y Motion; el software libre es mi mejor herramienta.
+Soy **Mariano Portal** ([devsiderio](https://github.com/devsiderio)), desarrollador web full stack en General Roca, Argentina. Hago sitios **veloces, accesibles y estáticos** con Astro y TypeScript, y programo con agentes ([OpenCode](https://opencode.ai)): delego lo repetitivo y reviso cada cambio con check, build y QA. El software libre es mi mejor herramienta.
 
 Estoy terminando la **Tecnicatura Universitaria en Software Libre** (UNL) y busco mi primera posición remota como desarrollador web. Antes del desarrollo trabajé en comunicación, soporte técnico y fotografía de eventos: oficios que hoy llevo al equipo.
 
@@ -35,6 +35,7 @@ Estoy terminando la **Tecnicatura Universitaria en Software Libre** (UNL) y busc
 ## Herramientas
 
 <p align="center">
+  <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-c8452a?style=flat-square&logo=opencode&logoColor=f4f0e6">
   <img alt="Astro" src="https://img.shields.io/badge/Astro-1c2b4a?style=flat-square&logo=astro&logoColor=f4f0e6">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1c2b4a?style=flat-square&logo=typescript&logoColor=f4f0e6">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1c2b4a?style=flat-square&logo=javascript&logoColor=f4f0e6">
