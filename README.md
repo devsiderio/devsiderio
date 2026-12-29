@@ -24,6 +24,10 @@ Soy **Mariano Portal** ([devsiderio](https://github.com/devsiderio)), desarrolla
 
 Estoy terminando la **Tecnicatura Universitaria en Software Libre** (UNL) y busco mi primera posición remota como desarrollador web. Antes del desarrollo trabajé en comunicación, soporte técnico y fotografía de eventos: oficios que hoy llevo al equipo.
 
+## Servicios
+
+Además del desarrollo web, ofrezco **consultoría digital** (diagnóstico y plan de acción para problemas y necesidades informáticas) y **mentoría de CVs** con [Reactive Resume](https://rxresu.me) y asistentes de IA. Detalle y precios estimados en [marianoportal.com/servicios](https://marianoportal.com/servicios/).
+
 ## Proyectos
 
 | Proyecto | Qué es | Stack |
